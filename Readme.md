@@ -3,6 +3,9 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/blackbird/cronparameters.svg?style=flat-square)](https://packagist.org/packages/blackbird/cronparameters)
 [![License: MIT](https://img.shields.io/github/license/blackbird-agency/magento-2-cron-php-parameters.svg?style=flat-square)](./LICENSE)
 
+- Store: <https://store.bird.eu/en/extension-cron-php-parameters-magento-2.html>
+- Support: <https://support.bird.eu/> or <support@bird.eu>
+
 This module allows you to add PHP parameters on Magento 2 cronjob installation.
 The free source is available at the [GitHub repository](https://github.com/blackbird-agency/magento-2-cron-php-parameters).
 
@@ -57,8 +60,8 @@ php bin/magento cron:install -p="-d max_execution_time=xxx"
 
 For further information, contact us:
 
-- by email: hello@bird.eu
-- or by form: [https://black.bird.eu/en/contacts/](https://black.bird.eu/contacts/)
+- by email: support@bird.eu
+- or by form: [https://support.bird.eu/](https://support.bird.eu/)
 
 ## Authors
 
